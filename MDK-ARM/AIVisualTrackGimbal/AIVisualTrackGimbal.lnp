@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"aivisualtrackgimbal\startup_stm32f103xb.o"
+"aivisualtrackgimbal\main.o"
+"aivisualtrackgimbal\gpio.o"
+"aivisualtrackgimbal\tim.o"
+"aivisualtrackgimbal\usart.o"
+"aivisualtrackgimbal\stm32f1xx_it.o"
+"aivisualtrackgimbal\stm32f1xx_hal_msp.o"
+"aivisualtrackgimbal\stm32f1xx_hal_gpio_ex.o"
+"aivisualtrackgimbal\stm32f1xx_hal_tim.o"
+"aivisualtrackgimbal\stm32f1xx_hal_tim_ex.o"
+"aivisualtrackgimbal\stm32f1xx_hal.o"
+"aivisualtrackgimbal\stm32f1xx_hal_rcc.o"
+"aivisualtrackgimbal\stm32f1xx_hal_rcc_ex.o"
+"aivisualtrackgimbal\stm32f1xx_hal_gpio.o"
+"aivisualtrackgimbal\stm32f1xx_hal_dma.o"
+"aivisualtrackgimbal\stm32f1xx_hal_cortex.o"
+"aivisualtrackgimbal\stm32f1xx_hal_pwr.o"
+"aivisualtrackgimbal\stm32f1xx_hal_flash.o"
+"aivisualtrackgimbal\stm32f1xx_hal_flash_ex.o"
+"aivisualtrackgimbal\stm32f1xx_hal_exti.o"
+"aivisualtrackgimbal\stm32f1xx_hal_uart.o"
+"aivisualtrackgimbal\system_stm32f1xx.o"
+--strict --scatter "AIVisualTrackGimbal\AIVisualTrackGimbal.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "AIVisualTrackGimbal.map" -o AIVisualTrackGimbal\AIVisualTrackGimbal.axf
