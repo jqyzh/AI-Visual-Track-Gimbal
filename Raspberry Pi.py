@@ -1,7 +1,7 @@
 from openai import OpenAI
 
 client = OpenAI(
-    api_key="sk-e680db3a80664e89940529fc94cb093c",
+    api_key="自己申请的密钥",
     base_url="https://api.deepseek.com"
     )
  
